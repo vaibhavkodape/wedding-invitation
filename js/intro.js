@@ -1,46 +1,34 @@
+// ======================================
+// PROJECT SAPTAPADI — OPENING COVER
+// Lifts the cover away and starts the music.
+// ======================================
+
 document.addEventListener("DOMContentLoaded", function () {
 
-    const introScreen = document.getElementById("introScreen");
-    const openInvitation = document.getElementById("openInvitation");
+    const cover = document.getElementById("introScreen");
+    const openButton = document.getElementById("openInvitation");
 
-    if (!introScreen || !openInvitation) {
+    if (!cover || !openButton) {
+        document.body.classList.add("is-open");
         return;
     }
 
-    document.body.style.overflow = "hidden";
+    document.body.classList.add("is-locked");
+    openButton.focus({ preventScroll: true });
 
-    openInvitation.addEventListener("click", function () {
+    openButton.addEventListener("click", function () {
 
-        introScreen.classList.add("is-opening");
+        // Must start inside the click so browsers allow audio.
+        playMusic();
+
+        cover.classList.add("is-opening");
+        document.body.classList.add("is-open");
+        document.body.classList.remove("is-locked");
 
         setTimeout(function () {
-
-            introScreen.classList.add("is-open");
-
-            document.body.style.overflow = "";
-
-        }, 1250);
-
-        const music = document.getElementById("backgroundMusic");
-
-        if (music) {
-            music.play().catch(function () {});
-        }
-
-        const label = document.getElementById("musicLabel");
-
-        if (label) {
-            label.textContent = "Pause music";
-        }
-
-        const toggle = document.getElementById("musicToggle");
-
-        if (toggle) {
-            toggle.setAttribute(
-                "aria-label",
-                "Pause background music"
-            );
-        }
+            cover.classList.add("is-open");
+            cover.setAttribute("aria-hidden", "true");
+        }, 1700);
 
     });
 

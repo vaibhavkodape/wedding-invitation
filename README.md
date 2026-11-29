@@ -16,14 +16,31 @@ The goal is to make every visitor feel like they are opening a premium royal wed
 
 ## Theme
 
-**Royal Midnight**
+**Kasavu Ivory** (V3, branch `v3-photo-editorial`)
 
-Primary Colors
+Built around the pre-wedding photographs: ivory cotton paper,
+kasavu-saree gold borders and temple-arch photo frames.
 
-- Royal Midnight Navy
-- Royal Gold
-- Warm Ivory
-- Deep Burgundy
+- Ivory paper `#faf6ee`
+- Kasavu gold `#a9853f`
+- Ink `#2b2620`
+
+Fonts: Cormorant Garamond (display), Jost (body), Tiro Devanagari Marathi.
+
+Page flow: Cover → Hero → Invitation → Our Story (four chapters, one per shoot)
+→ Saptapadi quote → Save the date & countdown → Gallery → Venue → RSVP → Footer.
+
+## Photos
+
+Camera originals go in `images/gallery/` (gitignored). Generate web versions with
+
+```
+swift tools/optimize-photos.swift images/gallery images/photos
+```
+
+then list them in `photos` inside `js/config.js`.
+
+The previous **Royal Midnight** theme (navy, gold, burgundy) lives on `main`.
 
 ---
 

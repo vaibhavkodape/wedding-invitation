@@ -1,2 +1,5 @@
 node_modules/
 .DS_Store
+# Camera originals (~190MB). Web versions are in images/photos/,
+# regenerate with: swift tools/optimize-photos.swift images/gallery images/photos
+images/gallery/*.JPG
