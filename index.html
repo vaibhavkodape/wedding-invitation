@@ -5,8 +5,21 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#faf6ee">
 
     <title>Vrundika & Vaibhav | Wedding Invitation</title>
+
+    <meta name="description" content="Vrundika and Vaibhav warmly invite you to celebrate their wedding on 21 February 2027 in Pune.">
+    <meta property="og:title" content="Vrundika & Vaibhav — 21 February 2027">
+    <meta property="og:description" content="Seven sacred steps. One beautiful forever. Join us in Pune.">
+    <meta property="og:image" content="images/photos/lg/p4680.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&family=Tiro+Devanagari+Marathi&display=swap">
+
+    <link rel="preload" as="image" href="images/photos/lg/p4680.jpg" media="(min-width: 760px)">
+    <link rel="preload" as="image" href="images/photos/lg/p4652.jpg" media="(max-width: 759px)">
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/intro.css">
@@ -16,102 +29,44 @@
 <body>
 
     <!-- ======================================================
-         CINEMATIC OPENING
+         OPENING COVER
     ======================================================= -->
 
-    <div id="introScreen" class="intro-screen">
+    <div id="introScreen" class="cover" role="dialog" aria-modal="true" aria-labelledby="coverNames">
 
-        <div class="intro-stage">
+        <div class="cover-border" aria-hidden="true"></div>
 
-            <div class="intro-moonlight" aria-hidden="true"></div>
+        <div class="cover-content">
 
-            <div class="intro-particles" aria-hidden="true"></div>
+            <p class="cover-blessing" data-config="blessing"></p>
 
-            <div class="intro-invitation">
-
-                <div class="intro-cover">
-
-                    <!-- Gold frame -->
-                    <div class="intro-frame" aria-hidden="true">
-
-                        <span class="intro-corner intro-corner-top-left"></span>
-                        <span class="intro-corner intro-corner-top-right"></span>
-                        <span class="intro-corner intro-corner-bottom-left"></span>
-                        <span class="intro-corner intro-corner-bottom-right"></span>
-
-                    </div>
-
-                    <!-- Subtle embossed texture -->
-                    <div class="intro-emboss" aria-hidden="true"></div>
-
-                    <!-- Invitation flap -->
-                    <div class="intro-flap">
-
-                        <div class="intro-flap-highlight" aria-hidden="true"></div>
-
-                    </div>
-
-                    <!-- Cover content -->
-                    <div class="intro-cover-content">
-
-                        <p class="intro-blessing">
-                            श्री गणेशाय नमः
-                        </p>
-
-                        <div class="intro-small-ornament" aria-hidden="true">
-                            <span></span>
-                            <span>✦</span>
-                            <span></span>
-                        </div>
-
-                        <div class="intro-names">
-
-                            <span class="intro-name">
-                                Vrundika
-                            </span>
-
-                            <span class="intro-name-ornament" aria-hidden="true">
-                                ✦
-                            </span>
-
-                            <span class="intro-name">
-                                Vaibhav
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Wax seal -->
-                    <button
-                        id="openInvitation"
-                        class="intro-seal"
-                        type="button"
-                        aria-label="Open invitation">
-
-                        <span class="intro-seal-inner" aria-hidden="true">
-
-                            <span class="intro-seal-flower">
-                                ✦
-                            </span>
-
-                        </span>
-
-                    </button>
-
-                    <div class="intro-touch">
-
-                        <span class="intro-touch-line"></span>
-
-                        <span>Touch to Begin</span>
-
-                        <span class="intro-touch-line"></span>
-
-                    </div>
-
-                </div>
-
+            <div class="monogram" aria-hidden="true">
+                <span data-config="brideInitial"></span>
+                <i>&amp;</i>
+                <span data-config="groomInitial"></span>
             </div>
+
+            <p class="eyebrow">You are invited to the wedding of</p>
+
+            <h1 id="coverNames" class="cover-names">
+                <span data-config="brideName"></span>
+                <em>&amp;</em>
+                <span data-config="groomName"></span>
+            </h1>
+
+            <div class="kasavu-rule" aria-hidden="true"></div>
+
+            <p class="cover-date">
+                <span data-config="weddingDate"></span>
+                <span class="dot">·</span>
+                <span data-config="weddingCity"></span>
+            </p>
+
+            <button id="openInvitation" class="button button-solid" type="button">
+                Open the invitation
+            </button>
+
+            <p class="cover-hint">Best experienced with sound on</p>
 
         </div>
 
@@ -119,10 +74,25 @@
 
 
     <!-- ======================================================
-         PAGE FRAME
+         HEADER
     ======================================================= -->
 
-    <div class="page-frame" aria-hidden="true"></div>
+    <header class="site-header" id="siteHeader">
+
+        <a class="header-monogram" href="#top" aria-label="Back to top">
+            <span data-config="brideInitial"></span><i>&amp;</i><span data-config="groomInitial"></span>
+        </a>
+
+        <nav class="header-nav" aria-label="Sections">
+            <a href="#story">Our story</a>
+            <a href="#date">The date</a>
+            <a href="#gallery">Moments</a>
+            <a href="#venue">Venue</a>
+        </nav>
+
+        <a class="header-rsvp" href="#rsvp">RSVP</a>
+
+    </header>
 
 
     <!-- ======================================================
@@ -135,114 +105,93 @@
         type="button"
         aria-label="Play background music">
 
-        <span class="music-icon">♪</span>
-
-        <span id="musicLabel">
-            Play music
+        <span class="music-bars" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
         </span>
+
+        <span id="musicLabel" class="music-label">Play music</span>
 
     </button>
 
 
-    <!-- ======================================================
-         MAIN INVITATION
-    ======================================================= -->
-
-    <main id="mainContent">
+    <main id="top">
 
 
         <!-- ==================================================
              HERO
         =================================================== -->
 
-        <section class="hero">
+        <section class="hero" aria-label="Welcome">
 
-            <div class="hero-overlay"></div>
+            <picture class="hero-photo">
+                <source media="(max-width: 759px)" srcset="images/photos/lg/p4652.jpg">
+                <img src="images/photos/lg/p4680.jpg" alt="Vrundika and Vaibhav laughing under falling rose petals by the river" fetchpriority="high">
+            </picture>
+
+            <div class="hero-shade" aria-hidden="true"></div>
 
             <div class="hero-content">
 
-                <p id="blessing" class="blessing"></p>
+                <p class="eyebrow eyebrow-light">The wedding of</p>
 
-                <div class="ornament">
-                    ✦
-                </div>
+                <h2 class="hero-names">
+                    <span data-config="brideName"></span>
+                    <em>&amp;</em>
+                    <span data-config="groomName"></span>
+                </h2>
 
-                <p class="subtitle">
-                    Together with our families
+                <p class="hero-date">
+                    <span data-config="weddingDateShort"></span>
+                    <span class="dot">·</span>
+                    <span data-config="weddingCity"></span>
                 </p>
-
-                <h1 id="brideName" class="name"></h1>
-
-                <p class="and">
-                    and
-                </p>
-
-                <h1 id="groomName" class="name"></h1>
-
-                <div class="divider">
-
-                    <span></span>
-
-                    <span>✦</span>
-
-                    <span></span>
-
-                </div>
-
-                <p class="invite">
-                    We warmly invite you to celebrate<br>
-                    the beginning of our forever
-                </p>
-
-                <p id="weddingInfo" class="date"></p>
-
-                <div class="scroll-indicator">
-
-                    <span>
-                        Scroll to begin
-                    </span>
-
-                    <span class="scroll-arrow">
-                        ↓
-                    </span>
-
-                </div>
 
             </div>
+
+            <a class="scroll-cue" href="#invitation" aria-label="Scroll to the invitation">
+                <span>Scroll</span>
+                <i aria-hidden="true"></i>
+            </a>
 
         </section>
 
 
         <!-- ==================================================
-             SAPTAPADI
+             INVITATION
         =================================================== -->
 
-        <section class="saptapadi-intro">
+        <section class="invitation" id="invitation">
 
-            <div class="section-inner">
+            <figure class="arch arch-left reveal" aria-hidden="true">
+                <img src="images/photos/sm/p5117.jpg" alt="" loading="lazy" width="720" height="1080">
+            </figure>
 
-                <p class="section-kicker">
-                    Saptapadi
-                </p>
+            <div class="invitation-card reveal">
 
-                <div class="section-ornament">
+                <p class="blessing-line" data-config="blessing"></p>
 
+                <div class="ornament" aria-hidden="true">
                     <span></span>
-
-                    <span>✦</span>
-
+                    <svg viewBox="0 0 24 24"><path d="M12 2c1.6 3.4 3.3 5.4 6.5 6.6-3.2 1.2-4.9 3.2-6.5 6.6-1.6-3.4-3.3-5.4-6.5-6.6C8.7 7.4 10.4 5.4 12 2Z"/><circle cx="12" cy="19.5" r="1.6"/></svg>
                     <span></span>
-
                 </div>
 
-                <h2 class="section-title">
-                    Seven sacred steps.<br>
-                    One beautiful forever.
-                </h2>
+                <p class="invitation-lead">
+                    With the blessings of our elders<br>
+                    and the love of our families,<br>
+                    we joyfully invite you to the wedding of
+                </p>
 
-                <p class="intro-text section-description">
-                    In the warmth of tradition, with the blessings of our loved ones,
-                    we begin a new chapter—hand in hand, heart to heart.
+                <p class="invitation-name" data-config="brideName"></p>
+                <p class="invitation-and">with</p>
+                <p class="invitation-name" data-config="groomName"></p>
+
+                <p class="invitation-when">
+                    <span data-config="weekday"></span>,
+                    <span data-config="weddingDate"></span>
+                    <br>
+                    <span data-config="venueName"></span>,
+                    <span data-config="weddingCity"></span>
                 </p>
 
                 <p class="marathi-line">
@@ -251,156 +200,184 @@
 
             </div>
 
+            <figure class="arch arch-right reveal" aria-hidden="true">
+                <img src="images/photos/sm/p4993.jpg" alt="" loading="lazy" width="720" height="1080">
+            </figure>
+
         </section>
 
 
         <!-- ==================================================
-             WEDDING DATE
+             OUR STORY — four chapters, one per photo shoot
         =================================================== -->
 
-        <section class="celebration">
+        <section class="story" id="story">
 
-            <div class="celebration-inner">
+            <header class="section-heading reveal">
+                <p class="eyebrow">Our story</p>
+                <h2>Four places,<br><em>one feeling.</em></h2>
+                <div class="kasavu-rule" aria-hidden="true"></div>
+            </header>
 
-                <p class="section-kicker">
-                    Save the date
-                </p>
+            <nav class="chapter-index reveal" aria-label="Chapters">
+                <a href="#chapter-river"><span>01</span>The river</a>
+                <a href="#chapter-stones"><span>02</span>The stones</a>
+                <a href="#chapter-wind"><span>03</span>The wind</a>
+                <a href="#chapter-lake"><span>04</span>The lake</a>
+            </nav>
 
-                <div class="section-ornament">
+            <!-- Each chapter's slides are filled from WeddingConfig.photos -->
 
-                    <span></span>
+            <article class="chapter" id="chapter-river" data-chapter="river">
 
-                    <span>✦</span>
-
-                    <span></span>
-
-                </div>
-
-                <p class="celebration-label">
-                    The wedding celebration
-                </p>
-
-                <div class="date-reveal">
-
-                    <span
-                        id="weddingDay"
-                        class="reveal-day">
-                    </span>
-
-                    <div class="reveal-month">
-
-                        <span id="weddingMonth"></span>
-
-                        <span id="weddingYear"></span>
-
+                <header class="chapter-head reveal">
+                    <span class="chapter-number">01</span>
+                    <div class="chapter-text">
+                        <p class="chapter-tag">Ivory, gold &amp; rose petals</p>
+                        <h3>Where the river slows</h3>
+                        <p>
+                            Morning mist, a quiet bank and a sky full of rose petals.
+                            We found that the calmest places hold the loudest laughter.
+                        </p>
                     </div>
+                    <div class="carousel-controls"></div>
+                </header>
 
-                </div>
+                <div class="carousel reveal"></div>
 
-                <p
-                    id="weddingLocation"
-                    class="celebration-city">
-                </p>
+            </article>
 
-                <p class="celebration-note">
-                    An evening of rituals, joy, music<br>
-                    and the blessings of those we hold dear.
-                </p>
+            <article class="chapter" id="chapter-stones" data-chapter="stones">
 
-                <button
-                    id="calendarButton"
-                    class="calendar-button"
-                    type="button">
+                <header class="chapter-head reveal">
+                    <span class="chapter-number">02</span>
+                    <div class="chapter-text">
+                        <p class="chapter-tag">An ancient temple</p>
+                        <h3>Among ancient stones</h3>
+                        <p>
+                            Walls that have watched centuries of promises. Between carved
+                            pillars and worn steps, ours felt like it had always belonged.
+                        </p>
+                    </div>
+                    <div class="carousel-controls"></div>
+                </header>
 
-                    <span>✦</span>
+                <div class="carousel reveal"></div>
 
-                    Add to calendar
+            </article>
 
-                </button>
+            <article class="chapter" id="chapter-wind" data-chapter="wind">
 
+                <header class="chapter-head reveal">
+                    <span class="chapter-number">03</span>
+                    <div class="chapter-text">
+                        <p class="chapter-tag">Waterfalls &amp; windmills</p>
+                        <h3>Chasing the wind</h3>
+                        <p>
+                            From a roaring waterfall to an open plateau of windmills,
+                            a day of running, spinning and never letting go.
+                        </p>
+                    </div>
+                    <div class="carousel-controls"></div>
+                </header>
+
+                <div class="carousel reveal"></div>
+
+            </article>
+
+            <article class="chapter" id="chapter-lake" data-chapter="lake">
+
+                <header class="chapter-head reveal">
+                    <span class="chapter-number">04</span>
+                    <div class="chapter-text">
+                        <p class="chapter-tag">Golden hour</p>
+                        <h3>Golden hour by the lake</h3>
+                        <p>
+                            Tall grass, a picnic basket and the softest light of the day.
+                            Some evenings feel like a beginning, and this one did.
+                        </p>
+                    </div>
+                    <div class="carousel-controls"></div>
+                </header>
+
+                <div class="carousel reveal"></div>
+
+            </article>
+
+        </section>
+
+
+        <!-- ==================================================
+             QUOTE
+        =================================================== -->
+
+        <section class="quote" aria-label="Saptapadi">
+
+            <img class="quote-photo" src="images/photos/lg/p5159.jpg" alt="" loading="lazy" aria-hidden="true">
+
+            <div class="quote-content reveal">
+                <p class="eyebrow eyebrow-light">Saptapadi</p>
+                <blockquote>
+                    Seven sacred steps.<br>
+                    <em>One beautiful forever.</em>
+                </blockquote>
             </div>
 
         </section>
 
 
         <!-- ==================================================
-             COUNTDOWN
+             SAVE THE DATE + COUNTDOWN
         =================================================== -->
 
-        <section class="countdown">
+        <section class="date-section" id="date">
 
-            <div class="countdown-inner">
+            <div class="date-card reveal">
 
-                <p class="section-kicker">
-                    The moment awaits
+                <p class="eyebrow">Save the date</p>
+
+                <div class="date-display">
+                    <span class="date-side" data-config="weekday"></span>
+                    <span class="date-day" data-config="weddingDay"></span>
+                    <span class="date-side">
+                        <span data-config="weddingMonth"></span>
+                        <span data-config="weddingYear"></span>
+                    </span>
+                </div>
+
+                <p class="date-time">
+                    Muhurat at <span data-config="weddingTime"></span>
                 </p>
 
-                <div class="section-ornament">
+                <div class="kasavu-rule" aria-hidden="true"></div>
 
-                    <span></span>
-
-                    <span>✦</span>
-
-                    <span></span>
-
-                </div>
-
-                <h2>
-                    Counting down to<br>
-                    our forever.
-                </h2>
-
-                <div class="countdown-grid">
+                <div class="countdown" role="timer" aria-label="Time until the wedding">
 
                     <div class="countdown-unit">
-
-                        <span id="countDays">
-                            00
-                        </span>
-
-                        <small>
-                            Days
-                        </small>
-
+                        <span id="countDays">00</span>
+                        <small>Days</small>
                     </div>
 
                     <div class="countdown-unit">
-
-                        <span id="countHours">
-                            00
-                        </span>
-
-                        <small>
-                            Hours
-                        </small>
-
+                        <span id="countHours">00</span>
+                        <small>Hours</small>
                     </div>
 
                     <div class="countdown-unit">
-
-                        <span id="countMinutes">
-                            00
-                        </span>
-
-                        <small>
-                            Minutes
-                        </small>
-
+                        <span id="countMinutes">00</span>
+                        <small>Minutes</small>
                     </div>
 
                     <div class="countdown-unit">
-
-                        <span id="countSeconds">
-                            00
-                        </span>
-
-                        <small>
-                            Seconds
-                        </small>
-
+                        <span id="countSeconds">00</span>
+                        <small>Seconds</small>
                     </div>
 
                 </div>
+
+                <button id="calendarButton" class="button button-outline" type="button">
+                    Add to calendar
+                </button>
 
             </div>
 
@@ -411,70 +388,16 @@
              GALLERY
         =================================================== -->
 
-        <section class="gallery">
+        <section class="gallery" id="gallery">
 
-            <div class="gallery-heading">
+            <header class="section-heading reveal">
+                <p class="eyebrow">Moments</p>
+                <h2>A glimpse of <em>us.</em></h2>
+                <div class="kasavu-rule" aria-hidden="true"></div>
+            </header>
 
-                <p class="section-kicker">
-                    A glimpse of us
-                </p>
-
-                <div class="section-ornament">
-
-                    <span></span>
-
-                    <span>✦</span>
-
-                    <span></span>
-
-                </div>
-
-                <h2>
-                    Moments before<br>
-                    our forever.
-                </h2>
-
-            </div>
-
-            <div class="gallery-grid">
-
-                <button
-                    class="gallery-card gallery-card-large"
-                    type="button"
-                    data-image="images/gallery/photo-1.jpeg"
-                    data-alt="Vrundika and Vaibhav together">
-
-                    <img
-                        src="images/gallery/photo-1.jpeg"
-                        alt="Vrundika and Vaibhav together">
-
-                </button>
-
-                <button
-                    class="gallery-card gallery-card-top"
-                    type="button"
-                    data-image="images/gallery/photo-2.jpeg"
-                    data-alt="Vrundika and Vaibhav smiling together">
-
-                    <img
-                        src="images/gallery/photo-2.jpeg"
-                        alt="Vrundika and Vaibhav smiling together">
-
-                </button>
-
-                <button
-                    class="gallery-card gallery-card-bottom"
-                    type="button"
-                    data-image="images/gallery/photo-3.jpeg"
-                    data-alt="Vrundika and Vaibhav in traditional attire">
-
-                    <img
-                        src="images/gallery/photo-3.jpeg"
-                        alt="Vrundika and Vaibhav in traditional attire">
-
-                </button>
-
-            </div>
+            <!-- Filled from WeddingConfig.photos -->
+            <div id="galleryGrid" class="gallery-grid"></div>
 
         </section>
 
@@ -483,56 +406,33 @@
              VENUE
         =================================================== -->
 
-        <section class="venue">
+        <section class="venue" id="venue">
 
-            <div class="venue-inner">
+            <figure class="venue-photo reveal">
+                <img src="images/photos/lg/p5198.jpg" alt="Sitting together in a stone window of an old temple" loading="lazy" width="1800" height="1201">
+            </figure>
 
-                <p class="section-kicker">
-                    The gathering
-                </p>
+            <div class="venue-card reveal">
 
-                <div class="section-ornament">
+                <p class="eyebrow">The venue</p>
 
-                    <span></span>
+                <h2 data-config="venueName"></h2>
 
-                    <span>✦</span>
+                <p class="venue-address" data-config="venueAddress"></p>
 
-                    <span></span>
+                <dl class="venue-details">
+                    <div>
+                        <dt>Date</dt>
+                        <dd data-config="weddingDate"></dd>
+                    </div>
+                    <div>
+                        <dt>Muhurat</dt>
+                        <dd data-config="weddingTime"></dd>
+                    </div>
+                </dl>
 
-                </div>
-
-                <p class="venue-label">
-                    Where our hearts gather
-                </p>
-
-                <h2 id="venueName"></h2>
-
-                <p
-                    id="venueAddress"
-                    class="venue-address">
-                </p>
-
-                <p class="venue-time">
-
-                    <span>
-                        Celebrations begin
-                    </span>
-
-                    <span id="weddingTime"></span>
-
-                </p>
-
-                <a
-                    id="mapsLink"
-                    class="maps-button"
-                    href="#"
-                    target="_blank"
-                    rel="noopener">
-
-                    <span>✦</span>
-
-                    View on Google Maps
-
+                <a id="mapsLink" class="button button-solid" href="#" target="_blank" rel="noopener">
+                    Get directions
                 </a>
 
             </div>
@@ -544,56 +444,29 @@
              RSVP
         =================================================== -->
 
-        <section class="rsvp">
+        <section class="rsvp" id="rsvp">
 
-            <div class="rsvp-inner">
+            <img class="rsvp-photo" src="images/photos/lg/p5714.jpg" alt="" loading="lazy" aria-hidden="true">
 
-                <p class="section-kicker">
-                    With love
-                </p>
+            <div class="rsvp-card reveal">
 
-                <div class="section-ornament">
+                <p class="eyebrow">Kindly respond</p>
 
-                    <span></span>
-
-                    <span>✦</span>
-
-                    <span></span>
-
-                </div>
-
-                <h2>
-                    Your presence<br>
-                    is our greatest blessing.
-                </h2>
+                <h2>Your presence is our<br><em>greatest blessing.</em></h2>
 
                 <p class="rsvp-message">
-                    Kindly confirm your presence and join us
-                    as we begin this beautiful journey together.
+                    Please let us know you'll be joining us, so we can
+                    welcome you with all the warmth you deserve.
                 </p>
+
+                <a id="rsvpWhatsAppLink" class="button button-solid" href="#" target="_blank" rel="noopener">
+                    Confirm on WhatsApp
+                </a>
 
                 <p class="rsvp-contact">
-                    RSVP with
-                    <span id="rsvpName"></span>
+                    or call <span data-config="rsvpName"></span> at
+                    <a id="rsvpPhoneLink" href="#" data-config="rsvpPhone"></a>
                 </p>
-
-                <p
-                    id="rsvpPhone"
-                    class="rsvp-phone">
-                </p>
-
-                <a
-                    id="rsvpWhatsAppLink"
-                    class="rsvp-button"
-                    href="#"
-                    target="_blank"
-                    rel="noopener">
-
-                    Confirm on WhatsApp
-
-                    <span>→</span>
-
-                </a>
 
             </div>
 
@@ -603,51 +476,62 @@
 
 
     <!-- ======================================================
-         GALLERY LIGHTBOX
+         FOOTER
     ======================================================= -->
 
-    <div
-        id="galleryLightbox"
-        class="gallery-lightbox"
-        aria-hidden="true">
+    <footer class="footer">
 
-        <button
-            id="lightboxClose"
-            class="lightbox-close"
-            type="button"
-            aria-label="Close photo">
+        <img class="footer-photo" src="images/photos/lg/p6109.jpg" alt="" loading="lazy" aria-hidden="true">
 
-            ×
+        <div class="footer-content">
 
+            <p class="footer-thanks">With love &amp; gratitude</p>
+
+            <p class="footer-names">
+                <span data-config="brideName"></span>
+                <em>&amp;</em>
+                <span data-config="groomName"></span>
+            </p>
+
+            <p class="footer-date" data-config="weddingDateShort"></p>
+
+            <p class="footer-credit" id="photoCredit"></p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ======================================================
+         LIGHTBOX
+    ======================================================= -->
+
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+
+        <button class="lightbox-button lightbox-close" id="lightboxClose" type="button" aria-label="Close photo">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
         </button>
 
-        <img
-            id="lightboxImage"
-            src=""
-            alt="">
+        <button class="lightbox-button lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg>
+        </button>
+
+        <figure class="lightbox-figure">
+            <img id="lightboxImage" src="" alt="">
+            <figcaption id="lightboxCounter"></figcaption>
+        </figure>
+
+        <button class="lightbox-button lightbox-next" id="lightboxNext" type="button" aria-label="Next photo">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg>
+        </button>
 
     </div>
 
 
-    <!-- ======================================================
-         BACKGROUND MUSIC
-    ======================================================= -->
-
-    <audio
-        id="backgroundMusic"
-        loop
-        preload="none">
-
-        <source
-            src="audio/wedding-bgm.mp3"
-            type="audio/mpeg">
-
+    <audio id="backgroundMusic" loop preload="none">
+        <source src="audio/wedding-bgm.mp3" type="audio/mpeg">
     </audio>
 
-
-    <!-- ======================================================
-         JAVASCRIPT
-    ======================================================= -->
 
     <script src="js/config.js"></script>
     <script src="js/main.js"></script>
